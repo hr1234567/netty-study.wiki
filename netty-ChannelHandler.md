@@ -4,7 +4,7 @@
 
 
  首先，从第一个问题开始，调用ServerBootstrap的bind方法后，调用栈如下：
-![image](E:\netty学习\picture\pipeline初始化栈.jpg)
+![](https://github.com/hr1234567/netty-study/blob/master/pipeline%E5%88%9D%E5%A7%8B%E5%8C%96%E6%A0%88.jpg)
 绑定端口时，会先触发初始化：
 
 ```
