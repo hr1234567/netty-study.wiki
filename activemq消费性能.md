@@ -1,6 +1,6 @@
 # activemq消费性能详解
 ### activemq消息传送机制图
-![image](E:\java\中间件\activemq\消息消费过程.jpg)
+![](https://github.com/hr1234567/netty-study/blob/master/%E6%B6%88%E6%81%AF%E6%B6%88%E8%B4%B9%E8%BF%87%E7%A8%8B.jpg)
 ### activemq消息接收流程
 #### 服务端消息消费过程--推模式
 1. 客户端创建消费者后，服务端会创建与客户端消费者一一对应的订阅者(Subcription)；
