@@ -32,13 +32,15 @@ netty是Reactor线程模型的一个实现，Reactor模型主要分为三种：
 * 主从多线程模型
 
 ##### 单线程模型
-
+![](https://github.com/hr1234567/netty/blob/master/%E5%8D%95%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B.jpg)
 单线程模型即acceptor处理handler处理都在一个线程中处理，缺点显而易见，当某个handler阻塞后，其他所有client的handler都得不到执行，acceptor也被阻塞，服务将不可用
 
 ##### 多线程模型
+https://github.com/hr1234567/netty/blob/master/%E5%A4%9A%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B.jpg
 多线程模型和单线程模型区别即：acceptor单独一个线程用于处理监听客户端TCP连接请求，而客户端连接的io操作则有一个NIO线程池负责
 
 ##### 主从线程模型
+https://github.com/hr1234567/netty/blob/master/%E4%B8%BB%E4%BB%8E%E7%BA%BF%E7%A8%8B%E6%A8%A1%E5%9E%8B.jpg
 当服务器需要处理大量连接请求时，单线程的acceptor可能会成为瓶颈，因此将连接请求也用线程池来处理的思想应运而生，这就是主从线程模型
 
 ##### netty线程模型
