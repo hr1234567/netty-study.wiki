@@ -37,8 +37,9 @@ httpclientConnectionManager是http连接的管理接口，实现类为PoolingHtt
     }`
 
 实际连接时，利用connectionOperator类来操作：
-`public void connect(
-            final HttpClientConnection conn,
+
+`
+   public void connect(final HttpClientConnection conn,
             final HttpRoute route,
             final int connectTimeout,
             final HttpContext context) throws IOException {
@@ -57,13 +58,14 @@ httpclientConnectionManager是http连接的管理接口，实现类为PoolingHtt
     }`
 核心连接代码如下：
 `
-public void connect(
+   public void connect(
             final ManagedHttpClientConnection conn,
             final HttpHost host,
             final InetSocketAddress localAddress,
             final int connectTimeout,
             final SocketConfig socketConfig,
             final HttpContext context) throws IOException {
+
         final Lookup<ConnectionSocketFactory> registry = getSocketFactoryRegistry(context);
         final ConnectionSocketFactory sf = registry.lookup(host.getSchemeName());
         if (sf == null) {
